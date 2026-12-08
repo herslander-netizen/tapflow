@@ -11,3 +11,6 @@ Não reutilizar infraestrutura ou dados de Flow/Alvo OS/Evolution. Não confundi
 
 ---
 Inventário documental de 08/12/2026. Nome sugerido e prioridades não são decisões executadas; evidências de código não substituem testes de produção.
+
+## Estado complementar — desenvolvimento fora da main
+Há 10 PRs anteriores abertos, todos em rascunho. PR #11 (https://github.com/herslander-netizen/tapflow/pull/11) relata consolidação de API, demo, cadastro, temas, 139 testes locais e D1 local. PR #13 (https://github.com/herslander-netizen/tapflow/pull/13) relata 7 migrações, 36 tabelas, 168 testes locais e ausência de Supabase próprio na data do PR. Testes não reexecutados. Isso é mais do que planejamento, mas não comprova produção. Resolver relação entre D1 e Supabase e preservar trabalho antes de escolher arquitetura; não aplicar migrações ou criar banco. Incubação é sugestão de prioridade, não descarte.
